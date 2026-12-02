@@ -51,7 +51,7 @@
 
 （2）打印预览应用（PrintSpooler）：系统打印预览界面，提供图片预览，打印机发现连接（P2P&MDNS），打印设置，执行打印等能力；
 
-（3）三方打印驱动应用：基于 CUPS 打印系统的打印机驱动实现；
+（3）三方打印驱动应用：基于 CUPS 打印系统的打印机驱动实现（对应组件为 CustomerDriver Extension）；
 
 ### 2.3. 打印服务
 
@@ -492,11 +492,11 @@ OpenHarmony扫描驱动通过驱动安装程序（见第六章）安装到系统
 （1）安装成功后打开 DevEco 选项下载 node.js 和 ohpm 选项，执行 Next 然后根据提示安装 SDK
 ![](figures/打印扫描驱动开发指南/图片11.png)
 
-（2）SDK 下载成功后创建项目，选择 Native C++，选择项目基本信息（SDK 使用新的，Model 使用默认的 Stage）
+（2）SDK 下载成功后创建项目，选择 Native C++，选择项目基本信息（在“Compatible SDK”下拉框中选择步骤（1）刚下载的新 SDK）
 ![](figures/打印扫描驱动开发指南/图片12.png)
 ![](figures/打印扫描驱动开发指南/图片13.png)
 
-（3）创建项目成功初始化项目资源时可能会出现以下报错，如果出现打开`C:\Users\xxx\.ohpm`，编辑.ohpm文件，添加`strict_ssl=false`，然后重启 DecEcoStudio
+（3）创建项目成功初始化项目资源时可能会出现以下报错，如果出现打开`C:\Users\xxx\.ohpm`，编辑.ohpmrc文件，添加`strict_ssl=false`，然后重启 DecEcoStudio
 ![](figures/打印扫描驱动开发指南/图片14.png)
 ![](figures/打印扫描驱动开发指南/图片15.png)
 
@@ -682,6 +682,7 @@ export default class DriverExtensionAbility extends DriverExtension {
 （5.3）两处修改完毕，重启 DevEco Studio
 
 （6）配置自动签名
+![](figures/打印扫描驱动开发指南/图片24.png)
 ![](figures/打印扫描驱动开发指南/图片25.png)
 
 登录账号后配置签名
